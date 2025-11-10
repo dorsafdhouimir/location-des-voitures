@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MORENT - Premium Car Rental</title>
+    <link rel="stylesheet" href="dorsaf.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-left">
+                <div class="logo">MORENT</div>
+                <div class="nav-links">
+                    <a href="ind.html" class="active">Home</a>
+                    <a href="#">Category</a>
+                    <a href="details.html">Details</a>
+                    <!-- <a href="fgg.html">Dashboard</a> -->
+                    <a href="Paiement.html">Payment</a>
+                </div>
+            </div>
+
+            <!-- <div class="nav-center">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search something here">
+                </div>
+            </div> -->
+
+            <div class="nav-icons">
+                <button class="icon-btn"><i class="far fa-heart"></i></button>
+                <button class="icon-btn"><i class="far fa-bell"></i></button>
+                <button class="icon-btn"><i class="fas fa-cog"></i></button>
+                <div class="profile-pic">
+                    <img src="Abstract Profile Photo Instagram Post  Free Canva Template.jpeg" alt="Profile">
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div style="display: flex;">
+        <aside class="sidebar">
+            <div class="filter-group">
+                <h3>Type</h3>
+                <label><input type="checkbox" data-type="Sport"> Sport</label>
+                <label><input type="checkbox" data-type="SUV"> SUV</label>
+                <label><input type="checkbox" data-type="MPV"> MPV</label>
+                <label><input type="checkbox" data-type="Sedan"> Sedan</label>
+                <label><input type="checkbox" data-type="Coupe"> Coupe</label>
+                <label><input type="checkbox" data-type="Hatchback"> Hatchback</label>
+            </div>
+            <div class="filter-group">
+                <h3>Capacity</h3>
+                <label><input type="checkbox" data-capacity="2"> 2 People</label>
+                <label><input type="checkbox" data-capacity="4"> 4 People</label>
+                <label><input type="checkbox" data-capacity="6"> 6 People</label>
+                <label><input type="checkbox" data-capacity="8"> 8 People</label>
+            </div>
+            <div class="price-range">
+                <h3>Price</h3>
+                <input type="range" min="0" max="100" value="100" step="1">
+                <div class="price-display"></div>
+            </div>
+        </aside>
+        
+        <main class="main-content">
+            <main class="main-content">
+                <div class="sec_car_container1">
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>Koenigsegg</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Sport</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="image 7 - Copie.png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>Rolls-Royce</span></h5>
+                      <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Sedan</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (3).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>All New Rush</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>SUV</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (4).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>MG ZX Exclusice</span></h5>
+                      <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Hatchback</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (6).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+                </div>
+              
+                <div class="recomdSec">
+                  <!-- <span>Recomendation Car</span> -->
+                </div>
+                <div class="sec_car_container1">
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>All New rush</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>SUV</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (4).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>New MG ZS</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>SUV</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (9).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>Koenigsegg</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Sport</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="image 7 - Copie.png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>Nissan GT - R</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Sport</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="image 8.png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>CR  - V</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>SUV</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (5).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>Nissan GT - R</span></h5>
+                      <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Sport</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="image 8.png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>MG ZX Excite</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>HatchBack</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (6).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>MG ZX Excite</span></h5>
+                      <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Hatchback</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (8).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 4 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>All New rush </span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>suv</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (4).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>New MG ZS</span></h5>
+                      <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>SUV</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (7).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>MG ZX Excite</span></h5>
+                      <span><i class="fa-solid fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>Hatchback</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (8).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+              
+                  <div class="card">
+                    <div class="card_name">
+                      <h5><span>MG ZX Excite</span></h5>
+                      <span><i class="fa-regular fa-heart"></i></span>
+                    </div>
+                    <div class="sport"><span>HatchBack</span></div>
+              
+                    <div class="cardImgSec">
+                      <div class="car_img_box">
+                        <img class="car_img" src="Car (6).png" alt="" />
+                      </div>
+                      <div class="card_icones">
+                        <div class="icon"><i class="fa-solid fa-gas-pump"></i> 90L</div>
+                        <div class="icon"> <img src="./images/wheel.ico" height="17px width20px" alt=""> Manual</div>
+                        <div class="icon"><i class="fa-solid fa-user-group"></i> 2 People</div>
+                      </div>
+                    </div>
+                    <div class="card_price_btn">
+                      <div class="price_box"><span class="price">$99.00/</span>day</div>
+                      <div><button class="rent_btn">Rent Now</button></div>
+                    </div>
+                  </div>
+                </div>
+    
+        <!-- Footer (Your Code) -->
+        <footer class="foot">
+          <div class="foot_text">
+              <h1>MORENT</h1>
+              <p>
+                  Our Vision is to provide convenience <br> and help increase your sales business.
+              </p>
+          </div>
+          <div class="foot_list">
+              <ul>
+                  <li>
+                      <h3>About</h3>
+                  </li>
+                  <li>How it works</li>
+                  <li>Featured</li>
+                  <li>Partnership</li>
+              </ul>
+          </div>
+          <div class="foot_list">
+              <ul>
+                  <li>
+                      <h3>Community</h3>
+                  </li>
+                  <li>Events</li>
+                  <li>Blogs</li>
+                  <li>Invite a friend</li>
+              </ul>
+          </div>
+          <div class="foot_list">
+              <ul>
+                  <li>
+                      <h3>Socials</h3>
+                  </li>
+                  <li>Discord</li>
+                  <li>Instagram</li>
+                  <li>Facebook</li>
+              </ul>
+          </div>
+      </footer>
+      <script>
+            document.addEventListener('DOMContentLoaded', function() {
+        // ====== SÉLECTEURS ET INITIALISATION ======
+        // Récupération des éléments de filtrage
+    const typeCheckboxes = document.querySelectorAll('.filter-group input[type="checkbox"]');
+    const priceRange = document.querySelector('.price-range input[type="range"]');
+    const cards = document.querySelectorAll('.card');
+
+        // ====== FONCTION PRINCIPALE DE FILTRAGE ======
+    function filterCars() {
+            // Récupération des types de véhicules sélectionnés
+        const selectedTypes = Array.from(document.querySelectorAll('.filter-group:first-child input[type="checkbox"]:checked'))
+            .map(checkbox => checkbox.parentElement.textContent.trim().toLowerCase());
+
+            // Récupération des capacités sélectionnées
+        const selectedCapacities = Array.from(document.querySelectorAll('.filter-group:nth-child(2) input[type="checkbox"]:checked'))
+            .map(checkbox => checkbox.parentElement.textContent.trim().toLowerCase());
+
+            // Récupération de la valeur maximale du prix
+        const maxPrice = parseFloat(priceRange.value);
+
+            // Application des filtres sur chaque carte
+        cards.forEach(card => {
+                // Extraction des données de la carte
+            const cardType = card.querySelector('.sport').textContent.trim().toLowerCase();
+            const cardCapacity = card.querySelector('.card_icones .icon:last-child').textContent.trim().toLowerCase();
+            const cardPrice = parseFloat(card.querySelector('.price').textContent.replace('$', '').replace('/day', ''));
+
+                // Vérification des correspondances pour chaque critère
+            const typeMatch = selectedTypes.length === 0 || selectedTypes.includes(cardType);
+            const capacityMatch = selectedCapacities.length === 0 || selectedCapacities.includes(cardCapacity);
+            const priceMatch = !maxPrice || cardPrice <= maxPrice;
+
+                // Affichage/masquage de la carte selon les critères
+            card.style.display = (typeMatch && capacityMatch && priceMatch) ? 'block' : 'none';
+        });
+    }
+
+        // ====== GESTION DES ÉVÉNEMENTS ======
+        // Écouteurs d'événements pour les checkboxes
+    typeCheckboxes.forEach(checkbox => {
+        checkbox.addEventListener('change', filterCars);
+    });
+
+        // Écouteur d'événement pour le slider de prix
+    priceRange.addEventListener('input', filterCars);
+
+        // ====== INITIALISATION DU SLIDER DE PRIX ======
+        // Configuration initiale du slider
+        priceRange.value = 100; // Prix maximum par défaut
+    const priceDisplay = document.createElement('div');
+    priceDisplay.className = 'price-display';
+    priceRange.parentElement.appendChild(priceDisplay);
+
+        // Fonction de mise à jour de l'affichage du prix
+    function updatePriceDisplay() {
+        priceDisplay.textContent = `Max Price: $${priceRange.value}`;
+    }
+
+        // Écouteur pour mettre à jour l'affichage du prix
+    priceRange.addEventListener('input', updatePriceDisplay);
+        updatePriceDisplay(); // Affichage initial
+
+        // ====== GESTION DES FAVORIS ======
+        const heartButtons = document.querySelectorAll('.fa-heart');
+        heartButtons.forEach(heart => {
+            heart.style.cursor = 'pointer';
+            heart.addEventListener('click', function() {
+                // Basculer entre favori et non-favori
+                if (this.classList.contains('fa-regular')) {
+                    this.classList.remove('fa-regular');
+                    this.classList.add('fa-solid');
+                    this.style.color = '#ff0000';
+                } else {
+                    this.classList.remove('fa-solid');
+                    this.classList.add('fa-regular');
+                    this.style.color = '#90A3bf';
+                }
+            });
+        });
+
+        // ====== GESTION DES NOTIFICATIONS ET PARAMÈTRES ======
+        const notificationBtn = document.querySelector('.nav-icons .fa-bell')?.parentElement;
+        const settingsBtn = document.querySelector('.nav-icons .fa-cog')?.parentElement;
+
+        // Gestionnaire de notifications
+        if (notificationBtn) {
+            notificationBtn.addEventListener('click', () => alert('Pas de nouvelles notifications'));
+        }
+
+        // Gestionnaire de paramètres
+        if (settingsBtn) {
+            settingsBtn.addEventListener('click', () => alert('Paramètres bientôt disponibles'));
+        }
+
+        // Lancement initial du filtrage
+    filterCars();
+});
+
+    
+    // 3. Gestion des cœurs (favoris)
+    const heartButtons = document.querySelectorAll('.fa-heart');
+    heartButtons.forEach(heart => {
+        heart.style.cursor = 'pointer';
+        heart.addEventListener('click', function() {
+            if (this.classList.contains('fa-regular')) {
+                this.classList.remove('fa-regular');
+                this.classList.add('fa-solid');
+                this.style.color = '#ff0000';
+            } else {
+                this.classList.remove('fa-solid');
+                this.classList.add('fa-regular');
+                this.style.color = '#90A3bf';
+            }
+        });
+    });
+
+    // 5. Gestion des notifications et paramètres
+    const notificationBtn = document.querySelector('.nav-icons .fa-bell')?.parentElement;
+    const settingsBtn = document.querySelector('.nav-icons .fa-cog')?.parentElement;
+
+    if (notificationBtn) {
+        notificationBtn.addEventListener('click', () => alert('Pas de nouvelles notifications'));
+    }
+    if (settingsBtn) {
+        settingsBtn.addEventListener('click', () => alert('Paramètres bientôt disponibles'));
+    }
+
+    // Initialiser les filtres
+    filterCars();
+ 
+      </script>
+</body>
+</html>
